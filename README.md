@@ -1,5 +1,11 @@
 # AppOfApps
 
+## About
+
+The purpose of this app is to serve as a portfolio for other apps inspired mainly by this repository from @florinpop17: [app-ideas](https://github.com/florinpop17/app-ideas/).
+
+---
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.4.
 
 ## Development server
@@ -57,3 +63,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## ⚖️ License
+
+This project is licensed under the GPLv3 License. See the [LICENSE](LICENSE) for more details.
